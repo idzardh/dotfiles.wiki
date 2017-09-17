@@ -6,4 +6,4 @@ XMonad: www.xmonad.org
 
 Current screenshots:
 
-![An empty screen](https://github.com/idzardh/dotfiles/screenshots/emptyScreen.png)
+![An empty screen](https://github.com/idzardh/dotfiles/blob/master/screenshots/emptyScreen.png)
